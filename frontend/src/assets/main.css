@@ -1,0 +1,48 @@
+
+/* --- GitWatcher Global Style Overrides --- */
+
+/* Theme Colors */
+:root {
+  --el-color-primary: #4a90e2;
+  --el-color-success: #7ed321;
+  --el-color-warning: #f5a623;
+  --el-color-danger: #d0021b;
+  --el-color-info: #bd10e0;
+  --custom-card-bg: #ffffff;
+  --custom-sidebar-bg: #2c3e50;
+}
+
+/* Card Styles */
+.el-card {
+  border-radius: 12px !important; /* Rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important; /* Softer shadow */
+  transition: all 0.3s ease-in-out; /* Smooth transition for hover effects */
+  border: none !important; /* Remove default border */
+}
+
+.el-card:hover {
+  transform: translateY(-5px); /* Lift card on hover */
+  box-shadow: 0 8px 20px rgba(74, 144, 226, 0.2) !important;
+}
+
+/* Button Styles */
+.el-button {
+  border-radius: 8px !important; /* Rounded buttons */
+  transition: all 0.2s ease; /* Smooth transition for clicks */
+}
+
+/* Specific button border style for changelog view button */
+.info-button {
+  border: 1px solid var(--el-color-primary) !important; /* Add border for the specific button */
+}
+
+/* Animation for dashboard cards appearing */
+.dashboard-card-enter-active {
+  transition: all 0.5s ease;
+}
+.dashboard-card-enter-from {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+

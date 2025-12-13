@@ -1,0 +1,24 @@
+/* 全局背景色 */
+body {
+    background-color: #f7f8fa; /* 更柔和的背景色 */
+}
+
+/* 统一的卡片风格 */
+.unified-card {
+    border-radius: 16px !important; /* 更大的圆角 */
+    border: 0 !important;
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.1) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important; /* 平滑过渡动画 */
+}
+
+.unified-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px -15px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* 仪表盘/主内容区域的容器 */
+.main-content-container {
+  padding: 32px;
+  background-color: #f7f8fa;
+  min-height: calc(100vh - 50px); /* 假设顶部导航栏高度为50px */
+}
